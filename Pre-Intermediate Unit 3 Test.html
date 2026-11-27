@@ -1,0 +1,404 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Pre-Intermediate Unit 3 Test</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
+<style>
+/* Layout: an exam booklet on a desk. Black "Test A" band, big unit number, boxed word banks, one paper card per section. */
+:root{
+  --bg:#e9ecf2; --paper:#ffffff; --ink:#14161c; --muted:#5a6273; --line:#c5cbd9; --soft:#f3f5f9;
+  --band:#0e0f12; --band-ink:#ffffff; --hi:#ffd93d; --hi-soft:#fff4bd; --hi-ink:#14161c;
+  --ok:#17703f; --ok-bg:#dff3e7; --bad:#b83232; --bad-bg:#fbe3e3;
+  --f-body:'Atkinson Hyperlegible',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --f-disp:'Bricolage Grotesque','Atkinson Hyperlegible',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0d0f13; --paper:#171a21; --ink:#eceff5; --muted:#9aa3b5; --line:#303644; --soft:#1e222b;
+  --band:#eceff5; --band-ink:#0e0f12; --hi:#ffd93d; --hi-soft:#4a4116; --hi-ink:#14161c;
+  --ok:#5fd394; --ok-bg:#12301f; --bad:#ff8c8c; --bad-bg:#3a1a1a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0d0f13; --paper:#171a21; --ink:#eceff5; --muted:#9aa3b5; --line:#303644; --soft:#1e222b;
+  --band:#eceff5; --band-ink:#0e0f12; --hi:#ffd93d; --hi-soft:#4a4116; --hi-ink:#14161c;
+  --ok:#5fd394; --ok-bg:#12301f; --bad:#ff8c8c; --bad-bg:#3a1a1a; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 var(--f-body);margin:0;
+  padding-inline:max(16px,env(safe-area-inset-left,0px)) max(16px,env(safe-area-inset-right,0px));padding-block:20px 60px}
+.wrap{max-width:820px;margin-inline:auto;display:flex;flex-direction:column;gap:18px}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+button,input,select{font:inherit;color:inherit;-webkit-appearance:none;appearance:none;border-radius:0;touch-action:manipulation}
+select.sel{background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 13px) 55%,calc(100% - 8px) 55%;background-size:5px 5px;background-repeat:no-repeat;padding-right:26px!important}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+
+/* booklet header */
+.cover{display:flex;align-items:flex-end;gap:14px;background:var(--paper);border:1.5px solid var(--line);padding:16px 16px 0;border-radius:4px;overflow:hidden}
+.bignum{font:800 clamp(88px,22vw,150px)/.8 var(--f-disp);letter-spacing:-.04em;padding-bottom:4px}
+.cover-r{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px;padding-bottom:0}
+.namebox{border:1.5px solid var(--ink);padding:6px 10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;min-height:44px}
+.namebox b{display:block;font:700 19px var(--f-body);letter-spacing:0;text-transform:none;overflow-wrap:anywhere}
+.band{background:var(--band);color:var(--band-ink);font:800 22px/1 var(--f-disp);padding:8px 12px}
+.sub{color:var(--muted);margin:0}
+h1{font:800 clamp(26px,6vw,36px)/1.1 var(--f-disp);margin:0;text-wrap:balance}
+h2{margin:0;font-size:17px}
+
+/* start */
+.card{background:var(--paper);border:1.5px solid var(--line);border-radius:4px;padding:20px;display:flex;flex-direction:column;gap:14px}
+label.lbl{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}
+.name-in{width:100%;border:1.5px solid var(--ink);background:var(--paper);padding:12px;border-radius:2px;font-size:18px}
+.btn{background:var(--hi);color:var(--hi-ink);border:2px solid var(--ink);font-weight:700;padding:12px 20px;border-radius:2px;cursor:pointer;font-size:17px}
+.btn:hover{filter:brightness(.96)} .btn:active{transform:translateY(1px)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.err{color:var(--bad);font-weight:700;margin:0}
+details{border:1px dashed var(--line);padding:8px 12px;border-radius:2px;font-size:14px}
+summary{cursor:pointer;color:var(--muted)}
+.seg{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.seg button{border:1.5px solid var(--line);background:var(--paper);padding:6px 14px;cursor:pointer;border-radius:2px}
+.seg button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+ul.rules{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:4px}
+
+/* sticky status bar */
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--paper);border:1.5px solid var(--ink);display:flex;gap:14px;align-items:center;padding:8px 12px;border-radius:2px;flex-wrap:wrap}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.bar .meter{flex:1;min-width:120px;height:8px;background:var(--soft);border:1px solid var(--line)}
+.bar .meter i{display:block;height:100%;background:var(--hi);width:0}
+.bar span{font-variant-numeric:tabular-nums;font-size:14px;font-weight:700;white-space:nowrap}
+
+/* sections */
+.sec{background:var(--paper);border:1.5px solid var(--line);border-radius:4px;padding:18px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.sh{display:flex;gap:10px;align-items:baseline}
+.sh .n{font:800 30px/1 var(--f-disp)}
+.sh p{margin:2px 0 0;color:var(--muted);font-size:15px}
+.words{display:flex;flex-wrap:wrap;gap:6px 16px;border:1.5px solid var(--ink);padding:10px 12px;background:var(--soft)}
+.words span{font-weight:700}
+.words s{opacity:.55}
+.sec ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:12px}
+.it{display:grid;grid-template-columns:28px 1fr;gap:6px;align-items:start}
+.it>b{color:var(--muted);font-variant-numeric:tabular-nums}
+.it .body{min-width:0;line-height:2.1}
+.ex{color:var(--muted)} .ex em{color:var(--ink);font-style:normal;font-weight:700;border-bottom:1.5px solid var(--ink)}
+.dl{margin:0;line-height:2.2}
+.dl b{display:inline-block;min-width:78px}
+.gapno{font-size:13px;color:var(--muted);font-weight:700}
+input.gap,input.line,select.sel{border:0;border-bottom:2px solid var(--ink);background:var(--soft);padding:2px 6px;border-radius:0;font-weight:700;color:var(--ink)}
+input.gap{width:8.5em;max-width:100%}
+input.line{width:100%;display:block}
+input.mid{width:11em;max-width:100%}
+select.sel{max-width:100%;font-weight:400;padding:3px 4px}
+input:focus,select:focus{background:var(--hi-soft);outline:none;border-bottom-color:var(--ink);box-shadow:0 3px 0 var(--hi)}
+.pill{border:1.5px solid var(--ink);background:var(--paper);border-radius:6px;padding:1px 9px;margin-inline:2px;cursor:pointer;font-style:italic;line-height:1.7}
+.pill.on{background:var(--hi);color:var(--hi-ink);font-weight:700;font-style:normal}
+.blank{letter-spacing:.05em}
+.story{margin:0;padding:12px 14px;background:var(--soft);border-left:6px solid var(--hi);line-height:1.7}
+.stack .pill{display:block;margin:6px 0;text-align:left;width:100%;padding:8px 12px;font-style:normal}
+.stack .body{line-height:1.5}
+.two{display:flex;flex-direction:column;line-height:1.7;margin-bottom:4px}
+.ft{display:flex;gap:10px;justify-content:flex-end;align-items:center;font-style:italic;font-size:14px;color:var(--muted)}
+.sbox{border:1.5px solid var(--ink);min-width:54px;text-align:center;padding:2px 8px;font:700 16px var(--f-body);font-style:normal;color:var(--ink);font-variant-numeric:tabular-nums}
+.tr .pair{display:flex;flex-direction:column;gap:6px;padding:10px 0;border-top:1px dashed var(--line)}
+.tr .pair:first-of-type{border-top:0}
+.tr .p{display:grid;grid-template-columns:34px 1fr;gap:6px;align-items:start}
+.tr .p b{font-weight:800}
+.tr .uz{font-weight:700;margin-bottom:2px}
+.fin{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.note{font-size:14px;color:var(--muted);margin:0}
+
+/* review marks */
+.rv-ok{color:var(--ok);font-weight:700} .rv-bad{color:var(--bad);font-weight:700}
+.is-ok{background:var(--ok-bg)!important;border-bottom-color:var(--ok)!important}
+.is-bad{background:var(--bad-bg)!important;border-bottom-color:var(--bad)!important;text-decoration:line-through}
+.pill.is-ok{border-color:var(--ok);color:var(--ok)} .pill.is-bad{border-color:var(--bad);color:var(--bad)}
+.key{display:inline-block;margin-left:6px;padding:0 6px;background:var(--ok-bg);color:var(--ok);font-weight:700;font-size:14px;line-height:1.6;text-decoration:none}
+.line-wrap{display:block}
+
+/* results */
+.score{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.score .big{font:800 clamp(72px,20vw,120px)/.9 var(--f-disp);letter-spacing:-.04em}
+.score .of{font:800 28px var(--f-disp);color:var(--muted)}
+.msg{font-size:19px;font-weight:700;margin:0}
+.bars{display:flex;flex-direction:column;gap:10px}
+.brow{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,2fr) 64px;gap:10px;align-items:center;font-size:15px}
+.brow .t{height:14px;background:var(--soft);border:1px solid var(--line)}
+.brow .t i{display:block;height:100%;background:var(--ink)}
+.brow .t i.lo{background:var(--bad)} .brow .t i.hi{background:var(--ok)}
+.brow .v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.tip{border-left:6px solid var(--hi);background:var(--soft);padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.tip b{font-size:17px}
+.tip .meta{font-size:14px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--ok-bg);color:var(--ok);font-weight:700;padding:3px 10px;border-radius:2px;font-size:14px}
+@media (max-width:520px){
+  .brow{grid-template-columns:1fr 56px}.brow .t{grid-column:1/-1;order:3}
+  .it{grid-template-columns:24px 1fr}.cover{padding:12px 12px 0}.bar>span:first-child{display:none}.bar{gap:10px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<div class="wrap" id="app"><div class="card"><h1>Unit 3 Test</h1><p class="msg">This test needs a web browser that can run it.</p><p>If you can read only this message, you opened the file in a preview (for example inside Telegram or the Files app). Open the test from its web address in Safari or Chrome instead. Ask your teacher for the link.</p></div></div>
+<noscript><div class="card"><p class="err">JavaScript is switched off in this browser, so the test cannot start. Turn it on or use another browser.</p></div></noscript>
+<script>
+'use strict';
+/* ---------- question bank: New Headway Pre-Intermediate 5th ed., Unit 3 "Good news, bad news!" (Student's Book pp.29-38) ---------- */
+const SHOW_ANSWERS = true;      // false = results screen hides the correct answers
+const STORE_KEY = 'hw5-pre-u3-v1';
+const UNIT_NO = 3, UNIT_NAME = 'Good news, bad news!', MINUTES = 30;
+const GR = 'Student’s Book p.30–32 · Grammar reference 3.1–3.3 p.144';
+const TAGS = {
+  PASTF:{l:'Past Simple forms (regular and irregular)',tip:'Regular verbs add -ed (stay → stayed). Watch the spelling: study → studied, stop → stopped, hope → hoped. Learn the irregular verbs: go → went, find → found, take → took.',ref:'Student’s Book p.30–31 ex.1, 6 · Irregular verbs p.158'},
+  PAST:{l:'Past Simple',tip:'Use the Past Simple for a finished action in the past: Five years ago, João found a sick penguin. He cleaned him and fed him sardines.',ref:GR},
+  PCONT:{l:'Past Continuous',tip:'Use was / were + verb-ing for an action in progress at a moment in the past: He was fishing when he found the penguin. The Past Simple is the shorter action that interrupts it.',ref:GR},
+  PASTQ:{l:'Past questions and negatives',tip:'Past Simple: did / didn’t + base verb (Where did he take it? He didn’t want to go). With was / were: Was she working? They weren’t listening.',ref:'Student’s Book p.30–31 ex.5, Grammar spot · Grammar reference 3.1–3.3 p.144'},
+  ADV:{l:'Adverbs: forms with -ly',tip:'Most adverbs add -ly: quiet → quietly. Check the spelling: easy → easily, noisy → noisily. Irregular: good → well. Some adverbs have the same form as the adjective: fast, hard, early.',ref:'Student’s Book p.36 ex.1–4'},
+  WO:{l:'Position of adjectives and adverbs',tip:'An adjective goes before the noun (a large dog). A manner adverb goes after the verb or after the object (He opened the door slowly). Frequency adverbs go before the main verb (He always arrives late) but after be (She is always happy).',ref:'Student’s Book p.36 ex.5 · p.38 ex.1'},
+  TIME:{l:'Time expressions: in, at, on',tip:'at + clock time and midnight (at six o’clock); on + days and dates (on Saturday, on January 18); in + months, years, seasons, parts of the day (in April, in 2015, in the evening). No preposition with last / this / yesterday / ago.',ref:'Student’s Book p.37 ex.6 · Grammar reference 3.4 p.144'},
+  DATE:{l:'Saying dates and years',tip:'Say dates with ordinal numbers: March the twenty-second or the twenty-second of March. Say years in two parts: 1994 = nineteen ninety-four, 2018 = twenty eighteen.',ref:'Student’s Book p.37 ex.1–5'},
+  READ:{l:'Reading a short story',tip:'Read each statement and find the sentence in the text that matches. Check the details: who, where, when and what happened.',ref:'Student’s Book p.33–35'}
+};
+const SEC = [
+  {k:'s1',type:'t',n:8,pts:1,t:'Past Simple: verb forms',i:'Write the Past Simple of the verb.'},
+  {k:'s2',type:'c',n:8,pts:1,t:'Past Simple or Past Continuous',i:'Tap the correct verb form.'},
+  {k:'s3',type:'t',n:5,pts:2,t:'Past questions and negatives',i:'Write the missing word.'},
+  {k:'s4',type:'t',n:6,pts:1,t:'Adverbs',i:'Write the adverb form of the word in brackets.'},
+  {k:'s5',type:'c',n:4,pts:1,t:'Word order: adjectives and adverbs',i:'Tap the correct sentence.',stack:1},
+  {k:'s6',type:'s',n:6,pts:1,t:'Saying when: time expressions',i:'Choose in, at, on or no preposition.'},
+  {k:'s7',type:'t',n:4,pts:1,t:'Saying when: dates and years',i:'Write the missing number in words.'},
+  {k:'s8',type:'c',n:4,pts:1,t:'Reading: a short news story',i:'Read the story. Tap true or false.'}
+];
+/* helpers: c = choice (right answer first), t = typed answer, sl = select from a list */
+const c=(x,ok,bad,tag)=>({k:'c',x,a:ok,b:bad,tag});
+const t=(x,a,tag)=>({k:'t',x,a:Array.isArray(a)?a:[a],tag});
+const sl=(x,a,tag)=>({x,a:Array.isArray(a)?a:[a],tag});
+const f=(v,a)=>t(v+' → ___',a,'PASTF'), ad=(x,a)=>t(x,a,'ADV'), wo=(a,b)=>c('___',a,b,'WO'), tm=(x,a)=>sl(x,a,'TIME'), dt=(x,a)=>t(x,a,'DATE'), tf=(x,ok)=>c(x+' ___',ok,ok==='true'?'false':'true','READ');
+const BANK = {};
+const PREP=['in','at','on','no preposition'];
+
+/* ----- Variant A ----- */
+BANK.A = {
+ s1:{pool:[f('become','became'),f('feed','fed'),f('go','went'),f('find','found'),f('grow','grew'),f('hear','heard'),f('creep','crept'),f('shine','shone'),f('study','studied'),f('stop','stopped'),f('hope','hoped'),f('stay','stayed')]},
+ s2:{pool:[c('I ___ a good film last night.','saw','was seeing','PAST'),c('While I ___ in the supermarket, I lost my phone.','was shopping','shopped','PCONT'),
+  c('The police stopped me because I ___ too fast.','was driving','drove','PCONT'),c('Nate ___ in love with the toy panda.','fell','was falling','PAST'),
+  c('When the phone rang, I ___ a bath.','was having','had','PCONT'),c('She ___ a letter to her friend yesterday.','wrote','was writing','PAST'),
+  c('What ___ you doing at nine o’clock last night?','were','did','PCONT'),c('João found a penguin while he ___.','was fishing','fished','PCONT'),
+  c('They ___ the race on TV when the lights went out.','were watching','watched','PCONT'),c('Alistair ___ his brother over the line.','pushed','was pushing','PAST'),
+  c('Last summer we ___ to the mountains.','went','were going','PAST')]},
+ s3:{pool:[t('‘___ you enjoy the party?’ ‘Yes, I did.’','did','PASTQ'),t('The penguin ___ want to go back into the water.','didn’t','PASTQ'),
+  t('‘What ___ you doing when I called?’ ‘I was cooking.’','were','PASTQ'),t('I ___ listening, so I missed the news.','wasn’t','PASTQ'),
+  t('‘Where ___ João find the penguin?’ ‘On the beach.’','did','PASTQ'),t('They ___ watching the race. They were at work.','weren’t','PASTQ'),
+  t('‘___ she working when you arrived?’ ‘Yes, she was.’','was','PASTQ'),t('We ___ go out last night because it was raining.','didn’t','PASTQ')]},
+ s4:{pool:[ad('She explained the rules ___. (clear)','clearly'),ad('The children played ___ in the garden. (noisy)','noisily'),ad('Drive ___! The road is icy. (careful)','carefully'),
+  ad('He passed the exam ___. (easy)','easily'),ad('I forgot the meeting ___. (complete)','completely'),ad('She speaks English very ___. (good)','well'),
+  ad('He played ___ and lost the game. (bad)','badly'),ad('He speaks Spanish ___. (fluent)','fluently'),ad('Please speak ___. The baby is sleeping. (quiet)','quietly'),ad('Walk ___, please. I can’t keep up. (slow)','slowly')]},
+ s5:{pool:[wo('She speaks English fluently.','She speaks fluently English.'),wo('A large dog jumped up at me.','A dog large jumped up at me.'),wo('He always arrives late.','He arrives always late.'),
+  wo('We had a lovely meal.','We had a meal lovely.'),wo('She is always happy.','She always is happy.'),wo('He opened the door slowly.','He opened slowly the door.')]},
+ s6:{opts:PREP,pool:[tm('I get up ___ seven o’clock.','at'),tm('We went to Samarkand ___ last summer.','no preposition'),tm('My birthday is ___ March.','in'),
+  tm('The lesson is ___ Monday morning.','on'),tm('He was born ___ 2008.','in'),tm('I called her ___ yesterday evening.','no preposition'),
+  tm('We met ___ the 1990s.','in'),tm('The party starts ___ midnight.','at'),tm('She arrived ___ two weeks ago.','no preposition'),tm('My exam is ___ June 12th.','on')]},
+ s7:{pool:[dt('March 22nd: It’s March the ___.','twenty-second'),dt('1 May: It’s the ___ of May.','first'),dt('25 December: It’s the twenty-fifth of ___.','December'),
+  dt('1994 is said ‘nineteen ___’.','ninety-four'),dt('2018 is said ‘twenty ___’.','eighteen'),dt('12 June: It’s June the ___.','twelfth'),
+  dt('3 February: It’s the ___ of February.','third'),dt('1848 is said ‘eighteen ___’.','forty-eight')]},
+ s8:{text:'Last Saturday, Dilnoza was walking home from the market when she saw a small brown dog outside a shop. The dog was wet and cold, and it was shaking. Dilnoza felt sorry for it, so she took it home and gave it some food. The next day she put a note on the shop door. Two days later a boy came to her house. He was crying with happiness because the dog was his.',
+  pool:[tf('Dilnoza was walking to the market when she saw the dog.','false'),tf('The dog was wet and cold.','true'),tf('Dilnoza left the dog outside the shop.','false'),
+  tf('A boy came to her house two days later.','true'),tf('Dilnoza put a note on the shop door the next day.','true')]}
+};
+
+/* ----- Variant B ----- */
+BANK.B = {
+ s1:{pool:[f('give','gave'),f('take','took'),f('feel','felt'),f('lead','led'),f('wake up','woke up'),f('stand up','stood up'),f('put','put'),f('breathe','breathed'),f('try','tried'),f('plan','planned'),f('arrive','arrived'),f('want','wanted')]},
+ s2:{pool:[c('We ___ dinner when the lights went out.','were having','had','PCONT'),c('I ___ my finger while I was cooking.','cut','was cutting','PAST'),
+  c('While she ___ the news, she fell asleep.','was reading','read','PCONT'),c('Bond ___ his gun from under his pillow.','took','was taking','PAST'),
+  c('What ___ you do when you saw the accident?','did','were','PAST'),c('It ___ heavily when we left the house.','was raining','rained','PCONT'),
+  c('I ___ my keys on the bus yesterday.','lost','was losing','PAST'),c('The boy ___ a message on a cardboard box.','wrote','was writing','PAST'),
+  c('At eight o’clock yesterday I ___ TV.','was watching','watched','PCONT'),c('Dindim ___ strong and healthy again soon.','became','was becoming','PAST'),
+  c('I ___ to the cinema with friends last night.','went','was going','PAST')]},
+ s3:{pool:[t('‘___ Alistair run with his brother?’ ‘Yes, he did.’','did','PASTQ'),t('He ___ see the car, so he didn’t stop.','didn’t','PASTQ'),
+  t('‘What ___ the boys doing at six o’clock?’ ‘They were training.’','were','PASTQ'),t('She ___ happy about the news.','wasn’t','PASTQ'),
+  t('‘How long ___ Dindim stay with João?’ ‘Eight months.’','did','PASTQ'),t('My parents ___ at home. They were on holiday.','weren’t','PASTQ'),
+  t('‘___ it raining when you left?’ ‘No, it wasn’t.’','was','PASTQ'),t('I ___ do my homework yesterday.','didn’t','PASTQ')]},
+ s4:{pool:[ad('My brother eats ___. (slow)','slowly'),ad('The students worked ___ for the test. (hard)','hard'),ad('He drives too ___. (fast)','fast'),
+  ad('I got up ___ this morning. (early)','early'),ad('The team won the game ___. (easy)','easily'),ad('She sang ___ at the party. (beautiful)','beautifully'),
+  ad('The man shouted ___. (angry)','angrily'),ad('He ___ closed the door. (quiet)','quietly'),ad('She plays the piano very ___. (good)','well'),ad('He ___ understood the problem. (complete)','completely')]},
+ s5:{pool:[wo('She plays the piano well.','She plays well the piano.'),wo('He gave me a kind smile.','He gave me a smile kind.'),wo('They never come on time.','They come never on time.'),
+  wo('I really like this song.','I like really this song.'),wo('He carefully read the instructions.','He read carefully the instructions.'),wo('My sister is often tired.','My sister often is tired.')]},
+ s6:{opts:PREP,pool:[tm('The film starts ___ half past eight.','at'),tm('I’m going to the cinema ___ tonight.','no preposition'),tm('It was very cold ___ January.','in'),
+  tm('We have a test ___ Friday.','on'),tm('My grandfather was born ___ 1950.','in'),tm('He phoned ___ last night.','no preposition'),
+  tm('We always visit my aunt ___ Sunday morning.','on'),tm('She works ___ the evening.','in'),tm('It snowed ___ the other day.','no preposition'),tm('My brother’s birthday is ___ June 5th.','on')]},
+ s7:{pool:[dt('31 October: It’s the ___ of October.','thirty-first'),dt('5 September: It’s September the ___.','fifth'),dt('2012 is said ‘twenty ___’.','twelve'),
+  dt('1980 is said ‘nineteen ___’.','eighty'),dt('20 April: It’s April the ___.','twentieth'),dt('2 July: It’s July the ___.','second'),
+  dt('1969 is said ‘nineteen sixty-___’.','nine'),dt('15 August: It’s the ___ of August.','fifteenth')]},
+ s8:{text:'On Monday morning, Rustam was waiting for the bus when he found a wallet on the seat. It had some money and a student card in it. Rustam wanted to keep the money, but he thought about the owner and felt bad. He went to the university office and gave them the wallet. That evening a girl phoned him. She was very happy, and she thanked him again and again.',
+  pool:[tf('Rustam found the wallet in the street.','false'),tf('The wallet had a student card in it.','true'),tf('Rustam kept the money.','false'),
+  tf('Rustam took the wallet to the university office.','true'),tf('The girl phoned Rustam in the morning.','false')]}
+};
+/* ---------- engine ---------- */
+const $=s=>document.querySelector(s), app=$('#app');
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+function norm(s){
+  s=String(s||'').toLowerCase().replace(/[‘’ʼ`]/g,"'");
+  s=s.replace(/cannot/g,'can not').replace(/can't/g,'can not').replace(/won't/g,'will not').replace(/let's/g,'let us').replace(/n't\b/g,' not')
+     .replace(/'m\b/g,' am').replace(/'re\b/g,' are').replace(/'ll\b/g,' will').replace(/'ve\b/g,' have').replace(/'d\b/g,' would').replace(/'s\b/g,' is');
+  return s.replace(/[^a-z0-9\s]/g,' ').replace(/\s+/g,' ').trim();
+}
+function fnv(s){let h=2166136261;for(let i=0;i<s.length;i++){h^=s.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
+function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};}
+function shuffle(arr,r){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+const pick=(arr,n,r)=>shuffle(arr.map((x,i)=>[x,i]),r).slice(0,n);
+
+/* build one student's paper: same name + variant always gives the same paper */
+function build(name,v){
+  const B=BANK[v], r=rng(fnv(norm(name)+'|'+v)), items=[], secs=[];
+  SEC.forEach((m,si)=>{
+    const n=si+1, D=B[m.k], chosen=pick(D.pool,m.n,r);
+    const mk=(src,o)=>{const it=Object.assign({sec:n,src,id:'s'+n+'_'+src,pts:m.pts},o);items.push(it);return it;};
+    let its, box=null;
+    if(m.type==='c') its=chosen.map(([o,i],k)=>mk(i,{kind:'choice',ans:o.a,acc:[o.a],opts:o.tag==='READ'?['true','false']:shuffle([o.a,o.b],r),tag:o.tag,x:o.x,no:k+1}));
+    else if(m.type==='t'){ if(D.box)box=shuffle(D.box,r); its=chosen.map(([o,i],k)=>mk(i,{kind:'text',acc:o.a,tag:o.tag,x:o.x,no:k+1})); }
+    else { const opts=shuffle(D.box||D.opts,r); if(D.box)box=opts; its=chosen.map(([o,i],k)=>mk(i,{kind:'select',acc:o.a,opts,tag:o.tag,x:o.x,no:k+1})); }
+    secs.push({n,box,text:D.text||null,items:its});
+  });
+  return {name,variant:v,secs,items};
+}
+
+const TOTAL=SEC.reduce((a,m)=>a+m.n*m.pts,0);
+/* ---------- state ---------- */
+const A={}; let S=null, view='start', base=0, T0=Date.now(), done=false, warned=false, forced='';
+const elapsed=()=>Math.round(base+(Date.now()-T0)/1000);
+const fmt=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');
+function save(){try{localStorage.setItem(STORE_KEY,JSON.stringify({name:S.name,variant:S.variant,A,el:elapsed(),done}));}catch(e){}}
+function load(){try{return JSON.parse(localStorage.getItem(STORE_KEY)||'null');}catch(e){return null;}}
+function wipe(){try{localStorage.removeItem(STORE_KEY);}catch(e){}}
+
+function grade(it){
+  const v=A[it.id]; if(v==null||v==='')return false;
+  if(it.kind==='text'){const n=norm(v);return it.acc.some(a=>norm(a)===n);}
+  return it.acc.includes(v);
+}
+function compute(){
+  let score=0,max=0; const tags={};
+  const secs=S.secs.map(sec=>{let e=0,m=0;sec.items.forEach(it=>{const ok=grade(it);m+=it.pts;if(ok)e+=it.pts;
+    const g=tags[it.tag]||(tags[it.tag]={e:0,m:0});g.m+=it.pts;if(ok)g.e+=it.pts;});score+=e;max+=m;return{n:sec.n,e,m};});
+  return{score,max,secs,tags};
+}
+
+/* ---------- renderers ---------- */
+let RV=false;
+function key(it){return SHOW_ANSWERS?`<span class="key">${esc(it.acc[0])}</span>`:'';}
+function inp(it,cls){
+  const v=A[it.id]||'';
+  if(RV){const ok=grade(it);return `<input class="${cls} ${ok?'is-ok':'is-bad'}" value="${esc(v)}" disabled aria-label="Answer ${it.no}">${ok?'':key(it)}`;}
+  return `<input class="${cls}" data-id="${it.id}" value="${esc(v)}" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-label="Answer ${it.no}">`;
+}
+function pills(it,stack){
+  return it.opts.map(o=>{
+    const sel=A[it.id]===o;
+    if(RV){let c='pill';if(o===it.ans)c+=' is-ok';else if(sel)c+=' is-bad';return `<span class="${c}">${esc(o)}</span>`;}
+    return `<button type="button" class="pill${sel?' on':''}" data-id="${it.id}" data-v="${esc(o)}" aria-pressed="${sel}">${esc(o)}</button>`;
+  }).join(stack?'':' / ');
+}
+function selEl(it){
+  const v=A[it.id]||'';
+  if(RV){const ok=grade(it);return `<select class="sel ${ok?'is-ok':'is-bad'}" disabled aria-label="Answer ${it.no}"><option>${esc(v||'(blank)')}</option></select>${ok?'':key(it)}`;}
+  return `<select class="sel" data-id="${it.id}" aria-label="Answer ${it.no}"><option value="">choose…</option>${it.opts.map(o=>`<option${o===v?' selected':''}>${esc(o)}</option>`).join('')}</select>`;
+}
+const withGap=(x,fn)=>x.split('___').map((p,i,a)=>p+(i<a.length-1?fn():'')).join('');
+
+function secHTML(sec){
+  const m=SEC[sec.n-1], max=sec.items.reduce((a,i)=>a+i.pts,0), e=sec.items.reduce((a,i)=>a+(grade(i)?i.pts:0),0);
+  const li=sec.items.map(it=>{
+    const h=it.kind==='choice'?withGap(esc(it.x),()=>pills(it,m.stack)):it.kind==='select'?withGap(esc(it.x),()=>selEl(it)):withGap(esc(it.x),()=>inp(it,'gap mid'));
+    return `<li class="it${m.stack?' stack':''}"><b>${it.no}</b><div class="body">${h}</div></li>`;
+  }).join('');
+  const story=sec.text?`<p class="story">${esc(sec.text)}</p>`:'';
+  const box=sec.box?`<div class="words">${sec.box.map(w=>`<span>${esc(w)}</span>`).join('')}</div>`:'';
+  return `<section class="sec" id="sec${sec.n}"><div class="sh"><span class="n">${sec.n}</span><div><h2>${m.t}</h2><p>${m.i}</p></div></div>${story}${box}<ol>${li}</ol>`+
+    `<div class="ft">${m.pts} point${m.pts>1?'s':''} for each correct answer <span class="sbox">${RV?e+' / '+max:max}</span></div></section>`;
+}
+
+function coverHTML(right){
+  return `<div class="cover"><div class="bignum">${UNIT_NO}</div><div class="cover-r">${right}</div></div>`;
+}
+function startHTML(){
+  const sv=load(); let resume='';
+  if(sv&&sv.name){const n=Object.values(sv.A||{}).filter(Boolean).length;
+    resume=`<div class="card"><p style="margin:0">${sv.done?'Finished test found for':'Unfinished test found for'} <b>${esc(sv.name)}</b> (${n} answered).</p><div class="row"><button class="btn" data-act="resume">${sv.done?'See my results':'Continue my test'}</button></div></div>`;}
+  return coverHTML(`<p class="sub">Pre-Intermediate · ${UNIT_NAME}</p><h1>Unit ${UNIT_NO} Test</h1><div class="band">Test A / B</div>`)+resume+
+  `<div class="card"><label class="lbl" for="nm">Your name</label><input id="nm" class="name-in" maxlength="60" autocomplete="name" placeholder="First name and surname"><p class="err" id="nerr" hidden>Write your name to start the test.</p>
+   <ul class="rules"><li>Your test is made from your name, so you get your own set of questions.</li><li>There are ${SEC.length} short parts and ${TOTAL} points. You have about ${MINUTES} minutes.</li><li>Write short answers in English. You can use short forms (I’m, don’t).</li><li>Do not close the page until you see your result.</li></ul>
+   <details><summary>Teacher options</summary><div class="seg" id="seg"><button type="button" data-act="force" data-v="" class="on">Auto</button><button type="button" data-act="force" data-v="A">Test A</button><button type="button" data-act="force" data-v="B">Test B</button></div><p class="note" style="margin-top:8px">Auto gives each name a test A or B. Choose A or B to give the whole class the same version.</p></details>
+   <div class="row"><button class="btn" data-act="start">Start the test</button></div></div>`;
+}
+function testHTML(){
+  return coverHTML(`<p class="sub">Pre-Intermediate · Unit ${UNIT_NO} · ${UNIT_NAME}</p><div class="namebox">Name<b>${esc(S.name)}</b></div><div class="band">Test ${S.variant}</div>`)+
+  `<div class="bar" role="status"><span>Test ${S.variant}</span><div class="meter"><i id="pm"></i></div><span id="pc"></span><span id="tm">00:00</span></div>`+
+  S.secs.map(secHTML).join('')+
+  `<div class="sec fin"><div class="ft" style="align-self:flex-end">TOTAL <span class="sbox">${S.items.reduce((a,i)=>a+i.pts,0)}</span></div><p class="err" id="warn"></p><button class="btn" data-act="finish">Finish test</button><p class="note">Check your spelling. Typed answers must match exactly.</p></div>`;
+}
+const MSG=p=>p>=90?'Excellent work!':p>=75?'Very good!':p>=60?'Good. You are nearly there.':p>=40?'Keep practising. Read the tips below.':'This unit needs more review. Start with the tips below.';
+function resultHTML(){
+  const R=compute(), t=R.tags;
+  const list=Object.entries(t).map(([k,g])=>({k,p:g.e/g.m,g}));
+  const weak=list.filter(x=>x.p<0.7).sort((a,b)=>a.p-b.p||b.g.m-a.g.m).slice(0,5);
+  const strong=list.filter(x=>x.p>=0.85).sort((a,b)=>b.p-a.p||b.g.m-a.g.m).slice(0,4);
+  const bars=R.secs.map(s=>{const p=s.e/s.m;return `<div class="brow"><span>${s.n}. ${SEC[s.n-1].t}</span><div class="t"><i class="${p<.5?'lo':p>=.8?'hi':''}" style="width:${Math.round(p*100)}%"></i></div><span class="v">${s.e} / ${s.m}</span></div>`;}).join('');
+  const wk=weak.length?weak.map(w=>`<div class="tip"><b>${TAGS[w.k].l}</b><span class="meta">${w.g.e} of ${w.g.m} point${w.g.m>1?"s":""}</span><span>${TAGS[w.k].tip}</span><span class="meta">Review: ${TAGS[w.k].ref}</span></div>`).join(''):'<p class="msg">No weak areas. Well done!</p>';
+  return coverHTML(`<p class="sub">Pre-Intermediate · Unit ${UNIT_NO} · ${UNIT_NAME}</p><div class="namebox">Name<b>${esc(S.name)}</b></div><div class="band">Test ${S.variant} · Result</div>`)+
+  `<div class="card"><div class="score"><span class="big">${R.score}</span><span class="of">/ ${R.max}</span></div><p class="msg">${MSG(R.score/R.max*100)}</p><p class="note">Time used: ${fmt(elapsed())}</p></div>`+
+  `<div class="card"><h2>Your score in each part</h2><div class="bars">${bars}</div></div>`+
+  `<div class="card"><h2>Areas to improve</h2>${wk}</div>`+
+  (strong.length?`<div class="card"><h2>Your strong areas</h2><div class="chips">${strong.map(s=>`<span class="chip">${TAGS[s.k].l}</span>`).join('')}</div></div>`:'')+
+  `<div class="card"><div class="row"><button class="btn" data-act="review">Show my marked paper</button><button class="btn ghost" data-act="copy">Copy my result</button><button class="btn ghost" data-act="again">New student</button></div><div id="cpy" class="note"></div></div><div id="paper" hidden></div>`;
+}
+
+/* ---------- actions ---------- */
+function render(){app.innerHTML=view==='start'?startHTML():view==='test'?testHTML():resultHTML();RV=false;if(view==='test')bar();if(view==='start')forceUI();}
+function bar(){const n=S.items.filter(i=>A[i.id]).length,pc=$('#pc'),pm=$('#pm');if(pc)pc.textContent=n+' / '+S.items.length+' answered';if(pm)pm.style.width=(n/S.items.length*100)+'%';}
+function forceUI(){document.querySelectorAll('#seg button').forEach(b=>b.classList.toggle('on',b.dataset.v===forced));}
+function begin(name,variant,sv){
+  S=build(name,variant);Object.keys(A).forEach(k=>delete A[k]);
+  if(sv){Object.assign(A,sv.A||{});base=sv.el||0;done=!!sv.done;}else{base=0;done=false;}
+  T0=Date.now();warned=false;view=done?'result':'test';render();save();window.scrollTo(0,0);
+}
+function doStart(){
+  const name=($('#nm').value||'').trim().replace(/\s+/g,' ');
+  if(name.length<2){$('#nerr').hidden=false;$('#nm').focus();return;}
+  const variant=forced||(fnv(norm(name))%2?'B':'A'), sv=load();
+  begin(name,variant,sv&&norm(sv.name)===norm(name)&&sv.variant===variant?sv:null);
+}
+function finish(force){
+  const blank=S.items.filter(i=>!A[i.id]).length;
+  if(blank&&!force&&!warned){warned=true;$('#warn').textContent='You left '+blank+' question'+(blank>1?'s':'')+' blank. Press “Finish test” again to hand in anyway.';return;}
+  base=elapsed();done=true;view='result';save();render();window.scrollTo(0,0);
+}
+async function copyRes(){
+  const R=compute(), weak=Object.entries(R.tags).filter(([k,g])=>g.e/g.m<0.7).map(([k])=>TAGS[k].l);
+  const txt=`${S.name} | Unit ${UNIT_NO} Test ${S.variant} | ${R.score}/${R.max} | ${fmt(elapsed())} | To improve: ${weak.join('; ')||'none'}`, box=$('#cpy');
+  try{await navigator.clipboard.writeText(txt);box.textContent='Copied. Paste it in a message to your teacher.';}
+  catch(e){box.innerHTML='<textarea readonly id="cptx" rows="3" style="width:100%;font:inherit"></textarea>';const ta=$('#cptx');ta.value=txt;ta.focus();ta.select();}
+}
+function review(btn){
+  const p=$('#paper');
+  if(p.hidden){RV=true;p.innerHTML=S.secs.map(secHTML).join('');RV=false;p.hidden=false;btn.textContent='Hide my marked paper';
+    p.style.cssText='display:flex;flex-direction:column;gap:18px';p.scrollIntoView({behavior:'smooth',block:'start'});}
+  else{p.hidden=true;btn.textContent='Show my marked paper';}
+}
+
+app.addEventListener('input',e=>{const id=e.target.dataset&&e.target.dataset.id;if(!id||view!=='test')return;A[id]=e.target.value;bar();save();});
+app.addEventListener('change',e=>{if(e.target.tagName!=='SELECT')return;const id=e.target.dataset.id;if(!id||view!=='test')return;A[id]=e.target.value;bar();save();});
+app.addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.id==='nm')doStart();});
+app.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.classList.contains('pill')&&b.dataset.id){
+    const id=b.dataset.id;A[id]=b.dataset.v;
+    document.querySelectorAll('button.pill[data-id="'+id+'"]').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on);});
+    bar();save();return;}
+  const a=b.dataset.act;
+  if(a==='start')doStart();
+  else if(a==='resume'){const sv=load();if(sv)begin(sv.name,sv.variant,sv);}
+  else if(a==='force'){forced=b.dataset.v;forceUI();}
+  else if(a==='finish')finish();
+  else if(a==='review')review(b);
+  else if(a==='copy')copyRes();
+  else if(a==='again'){wipe();S=null;view='start';forced='';render();window.scrollTo(0,0);}
+});
+setInterval(()=>{const e=$('#tm');if(e&&view==='test')e.textContent=fmt(elapsed());},1000);
+render();
+</script>
+
+</body></html>
